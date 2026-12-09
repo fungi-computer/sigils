@@ -1,5 +1,14 @@
 # @fungi.computer/sigils
 
+## 0.3.3
+
+### Patch Changes
+
+- Changes since 0.3.2:
+
+  - fix(sigils): lead the readme with why to use it
+  - fix(sigils): say what the readme gallery shows
+
 ## 0.3.2
 
 ### Patch Changes

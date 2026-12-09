@@ -3,7 +3,22 @@
 Sigils are Fungi's decorative SVG marks for interfaces, with a gallery that
 shows which drawings are approved, live or still concepts.
 
-![The Sigils gallery: the faces of the Apps on a desktop, as drawn marks](docs/media/readme-sigils.png)
+![The Sigils gallery: families of illustrated marks and the full icon library](docs/media/readme-sigils.png)
+
+Search the gallery by name, filter by status and preview each mark at five sizes
+
+## Why use it
+
+- Illustrated marks for apps, actions, conversations, generation and status,
+  drawn to read at small sizes.
+- One component: `<Sigil name="list" size={24} />` renders a scalable SVG with
+  no image files to host.
+- Typed names: `SigilName` and `isSigilName` catch a missing mark at build time
+  or at runtime.
+- Colours follow your theme through Stipe's illustration roles, with fallbacks
+  when Stipe is absent.
+- A ready tab icon: `fungiFaviconHref` is the Fungi mark as an SVG data URI for
+  `<link rel="icon">`. on a light, dark or themed canvas.
 
 ## Quick start
 
@@ -13,8 +28,8 @@ Install it:
 npm install @fungi.computer/sigils
 ```
 
-This illustrative example renders one decorative mark. Give its enclosing
-control its own accessible name:
+This renders one decorative mark. Give its enclosing control its own accessible
+name:
 
 ```tsx
 import { Sigil } from "@fungi.computer/sigils";
