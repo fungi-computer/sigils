@@ -1,6 +1,6 @@
 {
   "name": "@fungi.computer/sigils",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "author": "Levi <levi@technomancy.dev>",
   "private": false,
   "description": "Fungi's approved illustrated symbols and visual studies",
@@ -26,8 +26,7 @@
     "build": "tsc -p tsconfig.build.json && node scripts/emit-favicon.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "workbench": "ladle serve --host 127.0.0.1 --port 61031",
-    "smoke": "node test/stranger/runtime.mjs",
-    "prepack": "node scripts/prepare-package.mjs"
+    "smoke": "node test/stranger/runtime.mjs"
   },
   "peerDependencies": {
     "react": "^18.3.1 || ^19.2.0"

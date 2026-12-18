@@ -1,5 +1,13 @@
 # @fungi.computer/sigils
 
+## 0.3.4
+
+### Patch Changes
+
+- Changes since 0.3.3:
+
+  - fix(oyster): share package staging and preserve setup failures
+
 ## 0.3.3
 
 ### Patch Changes
