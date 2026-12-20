@@ -1,5 +1,13 @@
 # @fungi.computer/sigils
 
+## 0.4.1
+
+### Patch Changes
+
+- Changes since 0.4.0:
+
+  - fix(tooling): pack each package once for every stranger proof
+
 ## 0.4.0
 
 ### Minor Changes
