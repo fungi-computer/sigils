@@ -2,7 +2,7 @@
   "$schema": "https://typedoc.org/schema.json",
   "extends": "../../tooling/docs/typedoc.base.json",
   "name": "@fungi.computer/sigils",
-  "entryPoints": ["src/index.tsx"],
+  "entryPoints": ["src/index.tsx", "src/names.ts"],
   "tsconfig": "tsconfig.build.json",
   "out": "docs/api"
 }

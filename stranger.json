@@ -13,9 +13,13 @@
     "package/dist/index.js",
     "package/dist/motifs.d.ts",
     "package/dist/motifs.js",
+    "package/dist/names.d.ts",
+    "package/dist/names.js",
     "package/dist/sigil.d.ts",
     "package/dist/sigil.js",
     "package/docs/api/README.md",
+    "package/docs/api/index.md",
+    "package/docs/api/names.md",
     "package/package.json"
   ],
   "localDependencies": [],

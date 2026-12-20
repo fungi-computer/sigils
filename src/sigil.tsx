@@ -1,3 +1,6 @@
+import type { SigilName } from "./names.js";
+export type { SigilName } from "./names.js";
+
 import type { ReactNode } from "react";
 import { GenerateMediaArtwork, GenerateTextArtwork } from "./generation-art.js";
 import {
@@ -870,15 +873,9 @@ const symbols = {
       </g>
     </>
   ),
-} satisfies Record<string, ReactNode>;
+} satisfies Record<SigilName, ReactNode>;
 
-/**
- * Names accepted by the maintained Sigil registry.
- * @useDeclaredType
- */
-export type SigilName = keyof typeof symbols;
-
-/** Check an App declaration's icon against the maintained Sigil vocabulary. */
+/** Check an illustrated name without loading a second registry at runtime. */
 export function isSigilName(name: string): name is SigilName {
   return Object.hasOwn(symbols, name);
 }

@@ -25,7 +25,7 @@ Search the gallery by name, filter by status and preview each mark at five sizes
 Install it:
 
 ```sh
-npm install @fungi.computer/sigils
+npm install @fungi.computer/sigils react
 ```
 
 This renders one decorative mark. Give its enclosing control its own accessible
@@ -159,3 +159,8 @@ consumer, checks the exact shipped files, runs the public runtime fixture and
 compiles every JavaScript entrypoint with strict NodeNext and no library-check
 skip. This qualification does not publish npm releases or push a repository
 split.
+
+The `@fungi.computer/sigils/names` entry exports `sigilNames`, `SigilName` and
+`isSigilName` without loading React artwork. React is an optional peer so native
+data contracts can install and validate approved names without browser
+dependencies. Renderers install React and use `Sigil` from the main entry.

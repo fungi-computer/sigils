@@ -1,5 +1,16 @@
 # @fungi.computer/sigils
 
+## 0.4.0
+
+### Minor Changes
+
+- Changes since 0.3.4:
+
+  - fix(sigils): keep native name consumers free of React
+  - fix(chrome): finish compact header props and proof fixtures
+  - fix(chrome): preserve measured overflow within shell budget
+  - feat(chrome): publish App views in one window bar
+
 ## 0.3.4
 
 ### Patch Changes
