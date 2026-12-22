@@ -36,7 +36,7 @@
     "react": "^18.3.1 || ^19.2.0"
   },
   "devDependencies": {
-    "@fungi.computer/stipe": "0.1.4",
+    "@fungi.computer/stipe": "0.1.5",
     "@ladle/react": "5.1.1",
     "@tailwindcss/vite": "4.2.1",
     "@types/react": "18.3.3",
