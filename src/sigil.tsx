@@ -373,6 +373,31 @@ const symbols = {
     </>
   ),
   // An App tile dropping into place: another App installed into the Team.
+  // Settings: a cog with a spotted cap for its hub.
+  settings: (
+    <g transform="rotate(-9 32 32)">
+      {[0, 45, 90, 135].map((turn) => (
+        <rect
+          key={turn}
+          fill={blue}
+          x="25.5"
+          y="4"
+          width="13"
+          height="56"
+          rx="4.8"
+          transform={`rotate(${String(turn)} 32 32)`}
+        />
+      ))}
+      <circle fill={blue} cx="32" cy="32" r="21.5" />
+      <circle fill={cream} cx="32" cy="32" r="15" />
+      <circle fill={coral} cx="32" cy="32" r="11.4" />
+      <g fill={cream}>
+        <circle cx="28.6" cy="28.4" r="3.4" />
+        <circle cx="36.8" cy="32.2" r="2.6" />
+        <circle cx="30" cy="37.2" r="2.2" />
+      </g>
+    </g>
+  ),
   installApps: (
     <g transform="rotate(-6 32 32)">
       <rect

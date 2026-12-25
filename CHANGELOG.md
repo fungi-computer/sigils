@@ -1,5 +1,15 @@
 # @fungi.computer/sigils
 
+## 0.5.0
+
+### Minor Changes
+
+- Changes since 0.4.1:
+
+  - fix(sigils): drop a release process note from the README
+  - fix(repository): describe the Settings permission in the package references
+  - feat(sigils): draw the Settings mark
+
 ## 0.4.1
 
 ### Patch Changes

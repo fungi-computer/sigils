@@ -31,6 +31,7 @@ export const sigilNames = [
   "oyster",
   "tourtois",
   "allApps",
+  "settings",
   "search",
   "browser",
   "internet",

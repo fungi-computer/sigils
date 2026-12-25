@@ -55,6 +55,7 @@ const sigilNames: readonly [
   "oyster",
   "tourtois",
   "allApps",
+  "settings",
   "search",
   "browser",
   "internet",
@@ -108,6 +109,7 @@ function isSigilName(
   | "oyster"
   | "tourtois"
   | "allApps"
+  | "settings"
   | "browser"
   | "internet"
   | "members"
@@ -132,5 +134,5 @@ name is "search" \| "bonsai" \| "computer" \| "prints" \| "inkcap" \| "vishnu"
 \| "list" \| "chat" \| "read" \| "readConversations" \| "listAgents" \|
 "createAgents" \| "sendPrompts" \| "write" \| "run" \| "stop" \| "connected" \|
 "working" \| "complete" \| "installApps" \| "restricted" \| "error" \| "trellis"
-\| "games" \| "oyster" \| "tourtois" \| "allApps" \| "browser" \| "internet" \|
-"members" \| "sell" \| "schedule" \| "loop" \| "fungi"
+\| "games" \| "oyster" \| "tourtois" \| "allApps" \| "settings" \| "browser" \|
+"internet" \| "members" \| "sell" \| "schedule" \| "loop" \| "fungi"

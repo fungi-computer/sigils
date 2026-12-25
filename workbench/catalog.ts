@@ -180,6 +180,14 @@ export const marks: readonly Mark[] = [
     source: new URL("./round-two-drafts/allApps-a.png", import.meta.url).href,
   },
   {
+    id: "settings",
+    name: "Settings",
+    group: "Apps",
+    status: "Live",
+    detail: "The Settings App, composed as SVG",
+    sigil: "settings",
+  },
+  {
     id: "search",
     name: "Search",
     group: "Actions",
@@ -235,7 +243,7 @@ export const marks: readonly Mark[] = [
   },
   {
     id: "loop",
-    name: "Session Loop",
+    name: "Loop",
     group: "Conversation",
     status: "Approved",
     detail:
